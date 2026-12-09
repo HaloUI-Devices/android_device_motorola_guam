@@ -10,11 +10,11 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 # Inherit from device
 $(call inherit-product, device/motorola/guam/device.mk)
 
-# Inherit some common Halcyon stuff.
-$(call inherit-product, vendor/halcyon/config/common.mk)
+# Inherit some common LineageOS stuff.
+$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
 # Device identifier. This must come after all inclusions.
-PRODUCT_NAME := halcyon_guam
+PRODUCT_NAME := lineage_guam
 PRODUCT_DEVICE := guam
 PRODUCT_BRAND := motorola
 PRODUCT_MODEL := moto e(7) plus
@@ -26,3 +26,8 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="guam_retail-user 10 QPZ30.30-Q3-38-69-14 25018 release-keys" \
     BuildFingerprint=motorola/guam_retail/guam:10/QPZ30.30-Q3-38-69-14/25018:user/release-keys \
     DeviceProduct=guam_retail
+
+# Flags
+HALOUI_MAINTAINER := cinnamonbunni
+TARGET_ENABLE_BLUR := true
+TARGET_FACE_UNLOCK_SUPPORTED := true

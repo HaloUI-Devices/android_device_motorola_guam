@@ -22,6 +22,3 @@ ro.hardware.keystore_desede=true
 # Radio
 ro.vendor.radio.imei.sv=29
 
-# SoC
-ro.halcyon.soc.marketname=Qualcomm Snapdragon 460
-
