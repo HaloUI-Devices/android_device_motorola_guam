@@ -36,6 +36,10 @@ PRODUCT_PACKAGES += \
 # LiveDisplay
 $(call soong_config_set_bool,livedisplay_sysfs,enable_ab,true)
 
+# MotCamera2
+TARGET_MOTCAMERA2 := whitney
+$(call inherit-product, vendor/motorola/MotCamera2/motcamera2.mk)
+
 # Overlay
 PRODUCT_PACKAGES += \
     FrameworksResDevice \
